@@ -8,5 +8,3 @@ Lastest version:
 **[v0.1-alpha](https://github.com/pawciut/BLPConverterGUI/releases/download/0.1/BLPConverterGUI.v0.1.zip)**
 
 
-Screenshot:
-
